@@ -1,0 +1,8 @@
+{
+  "organization": "YOUR-ORG",
+  "generated_at": "2026-12-14T00:00:00Z",
+  "repositories": [
+    {"name_with_owner": "YOUR-ORG/frontend", "include_archived": false, "modules": ["pnpm", "gitleaks", "nodejs", "nextjs"]},
+    {"name_with_owner": "YOUR-ORG/api", "include_archived": false, "modules": ["pnpm", "gitleaks", "nodejs"]}
+  ]
+}

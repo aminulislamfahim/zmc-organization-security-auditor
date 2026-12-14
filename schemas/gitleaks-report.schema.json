@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/gitleaks-report.schema.json",
+  "title": "Normalized Gitleaks Finding",
+  "type": "object",
+  "required": ["repository", "module", "rule_id", "file", "redacted"],
+  "properties": {
+    "repository": {"type": "string"},
+    "module": {"const": "gitleaks"},
+    "rule_id": {"type": ["string", "null"]},
+    "description": {"type": ["string", "null"]},
+    "file": {"type": ["string", "null"]},
+    "commit": {"type": ["string", "null"]},
+    "start_line": {"type": ["integer", "null"]},
+    "author": {"type": ["string", "null"]},
+    "date": {"type": ["string", "null"]},
+    "fingerprint": {"type": ["string", "null"]},
+    "redacted": {"const": true},
+    "severity": {"const": "review_required"}
+  },
+  "additionalProperties": true
+}

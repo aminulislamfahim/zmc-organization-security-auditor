@@ -1,0 +1,8 @@
+{
+  "includeArchivedDefault": "ask",
+  "cloneDepth": 0,
+  "pnpmAuditProductionOnly": false,
+  "gitleaksScanAllHistory": true,
+  "redactSecretsInNormalizedReports": true,
+  "continueOnModuleError": true
+}

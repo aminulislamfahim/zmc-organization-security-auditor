@@ -1,0 +1,15 @@
+# Optional project-level Gitleaks configuration.
+# Gitleaks includes built-in rules; this file is a safe starting point for
+# organization-specific extensions. Do not add real credentials here.
+
+title = "ZMC Organization Security Auditor"
+
+[extend]
+useDefault = true
+
+# Example custom rule (disabled until the organization defines a reliable format):
+# [[rules]]
+# id = "internal-token-format"
+# description = "Example internal token pattern"
+# regex = '''ZMC_EXAMPLE_[A-Za-z0-9]{24}'''
+# secretGroup = 0

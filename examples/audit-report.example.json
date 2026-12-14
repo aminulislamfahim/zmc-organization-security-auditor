@@ -1,0 +1,17 @@
+{
+  "organization": "YOUR-ORG",
+  "repository": "YOUR-ORG/frontend",
+  "module": "nextjs",
+  "status": "completed",
+  "generated_at": "2026-12-14T00:00:00Z",
+  "findings": [
+    {
+      "id": "NEXT-CONFIG-001",
+      "severity": "review_required",
+      "title": "Review framework security configuration",
+      "file": "next.config.js",
+      "evidence": "Example placeholder; replace with actual scan evidence.",
+      "recommendation": "Review the configuration against current Next.js documentation."
+    }
+  ]
+}
